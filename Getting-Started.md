@@ -1,7 +1,9 @@
 # Getting Started
 
-Tomo Analytica use the following system:
+Tomo Analytica uses the following system:
+
 Django 1.11
+
 Python 2.7
 
 Please refer to following links for installations.
