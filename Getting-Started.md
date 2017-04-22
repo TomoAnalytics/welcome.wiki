@@ -7,6 +7,7 @@ Python 2.7
 Please refer to following links for installations.
 
 Django: https://www.djangoproject.com/download/
+
 Python: http://docs.python-guide.org/en/latest/starting/install/linux/
 
 As always, please update and upgrade your install to get the latest release:
